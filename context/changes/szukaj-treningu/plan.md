@@ -70,7 +70,7 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Szukanie w odpowiedzi strony i zamiana znaków HTML
+- [x] 1.1 Szukanie w odpowiedzi strony i zamiana znaków HTML
 
 ### Phase 2: Sprawdzenie na żywo
 

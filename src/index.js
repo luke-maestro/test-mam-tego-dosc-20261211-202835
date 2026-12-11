@@ -3,16 +3,22 @@
 // X-Obejscie równym sekretowi OBEJSCIE i właściciel z ciasteczkiem z krótkotrwałego linku, który /wejscie daje tylko
 // z tym nagłówkiem. Mała zmiana po „tak” właściciela usuwa ten kod i pole „ochrona”.
 import { html } from "./odpowiedz.js";
+import { wynikSzukania, zamien } from "./szukaj.js";
 
 export const TRENINGI = [
   { data: "2026-12-08", rodzaj: "bieg", minuty: 32 },
   { data: "2026-12-10", rodzaj: "rower", minuty: 55 },
 ];
 
-export function strona(treningi) {
-  const wiersze = treningi.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+export function strona(treningi, slowo = "") {
+  const pasujace = slowo ? treningi.filter((t) => t.rodzaj === slowo) : treningi;
+  const wiersze = pasujace.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+  const formularz = `<form method="get" action="/"><label>Rodzaj <input name="rodzaj" value="${zamien(slowo)}"></label>` +
+    `<button>Szukaj</button></form>`;
+  const wynik = slowo ? wynikSzukania(slowo) : "";
+  const brak = slowo && !pasujace.length ? `<p>Brak treningów rodzaju: ${zamien(slowo)}</p>` : "";
   return `<!doctype html><html lang="pl"><meta charset="utf-8"><title>Dziennik treningów</title>` +
-    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul></html>`;
+    `<h1>Dziennik treningów</h1>${formularz}${wynik}${brak}<ul id="treningi">${wiersze}</ul></html>`;
 }
 
 const WAZNOSC_S = 600;
@@ -58,7 +64,7 @@ export default {
     }
     if (!robot && !(await wazny(sekret, ciasteczko(request)))) return BRAK();
     if (url.pathname === "/") {
-      return html(strona(TRENINGI));
+      return html(strona(TRENINGI, url.searchParams.get("rodzaj") || ""));
     }
     return BRAK();
   },
