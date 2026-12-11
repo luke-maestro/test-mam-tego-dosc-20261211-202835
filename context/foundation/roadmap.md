@@ -17,7 +17,7 @@ top_blocker: none
 
 | ID   | Change ID    | Outcome (user can …) | Prerequisites | PRD refs | Status |
 | ---- | ------------ | -------------------- | ------------- | -------- | ------ |
-| S-01 | szukaj-treningu | Ania szuka treningu po rodzaju | — | US-01 | ready |
+| S-01 | szukaj-treningu | Ania szuka treningu po rodzaju | — | US-01 | done |
 
 ## Baseline
 
@@ -36,7 +36,7 @@ top_blocker: none
 - **Blockers:** —
 - **Unknowns:** —
 - **Risk:** pole szukania na stronie
-- **Status:** ready
+- **Status:** done
 - **Potrzebuje:** nic
 
 ## Done
