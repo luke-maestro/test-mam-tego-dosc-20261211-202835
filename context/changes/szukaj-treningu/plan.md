@@ -70,10 +70,10 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Szukanie w odpowiedzi strony i zamiana znaków HTML
+- [x] 1.1 Szukanie w odpowiedzi strony i zamiana znaków HTML — 9ff9916
 
 ### Phase 2: Sprawdzenie na żywo
 
 #### Automated
 
-- [ ] 2.1 Starter szukanie i pełny zestaw testów
+- [x] 2.1 Starter szukanie i pełny zestaw testów
