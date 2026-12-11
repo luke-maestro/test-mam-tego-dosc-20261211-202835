@@ -1,7 +1,7 @@
 ---
 change_id: szukaj-treningu
 title: Ania szuka treningu po rodzaju na stronie z listą treningów
-status: implementing
+status: implemented
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null

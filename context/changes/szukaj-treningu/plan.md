@@ -76,4 +76,4 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 2.1 Starter szukanie i pełny zestaw testów
+- [x] 2.1 Starter szukanie i pełny zestaw testów — fcf67eb
