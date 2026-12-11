@@ -38,3 +38,7 @@ top_blocker: none
 - **Risk:** pole szukania na stronie
 - **Status:** ready
 - **Potrzebuje:** nic
+
+## Done
+
+- **S-01: Ania szuka treningu po rodzaju** — Archived 2026-12-11 → `context/archive/2026-12-11-szukaj-treningu/`. Lesson: —.
